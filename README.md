@@ -6,7 +6,7 @@ Frontend developer from Shizuoka, Japan.
 
 Explore my projects, career timeline, and technical writing.
 
-[Portfolio source code](https://github.com/Sho0226/portfolio) · [GitHub repositories](https://github.com/Sho0226?tab=repositories) · [GitHub activity](https://github.com/Sho0226#contribution-activity) · [@sho_26_ts on X](https://twitter.com/sho_26_ts)
+[Portfolio source code](https://github.com/Sho0226/portfolio) · [@sho_26_ts on X](https://twitter.com/sho_26_ts)
 
 ## Tech stack
 
